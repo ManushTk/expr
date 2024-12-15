@@ -1,2 +1,3 @@
 hello this is the content inside the sample.txt file
 ok
+GOOD MORNING

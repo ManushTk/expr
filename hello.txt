@@ -1,1 +1,2 @@
 hello ,how are you
+wellcome to git class
